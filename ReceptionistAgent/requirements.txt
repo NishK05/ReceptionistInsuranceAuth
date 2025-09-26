@@ -1,0 +1,6 @@
+flask
+twilio
+openai
+requests
+pytz
+python-dotenv
